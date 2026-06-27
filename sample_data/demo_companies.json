@@ -1,0 +1,68 @@
+{
+  "midwest mechanical services": {
+    "company_name": "Midwest Mechanical Services",
+    "website": "www.midwestmechanicalservices.example",
+    "industry": "Commercial HVAC & Mechanical Maintenance",
+    "headquarters": "Columbus, OH",
+    "founded_year": "2003",
+    "estimated_employees": "85-110 (estimated from job postings; unverified)",
+    "ownership_type": "Founder-owned, privately held",
+    "business_summary": "Provides preventive maintenance, repair, and installation services for commercial HVAC, refrigeration, and building mechanical systems across the Midwest. Revenue is largely contract-based with recurring service agreements.",
+    "products_services": "Scheduled HVAC maintenance contracts, emergency repair, controls retrofits, refrigeration service for light-industrial and commercial clients.",
+    "target_customers": "Property managers, regional grocery chains, light manufacturing facilities, school districts.",
+    "recurring_revenue_evidence": {
+      "value": "Majority of revenue under multi-year service contracts (per company website service-agreement language)",
+      "confidence": "medium - based on public marketing copy, not financials"
+    },
+    "founder_led": {
+      "value": true,
+      "evidence": "Company website lists founder as active President; no PE or institutional ownership disclosed"
+    },
+    "market_fragmentation_notes": "Commercial HVAC services is a highly fragmented, technician-driven industry with thousands of regional independent operators - a common roll-up thesis.",
+    "geographic_footprint": "Primarily Ohio, with some coverage into Indiana and Kentucky",
+    "customer_concentration_risk": {
+      "value": "low-to-medium",
+      "evidence": "Client list spans multiple sectors (grocery, education, light industrial); no single named anchor client disclosed publicly"
+    },
+    "growth_drivers": "Service contract cross-sell, geographic expansion via tuck-in acquisitions of smaller regional shops, technician capacity constraints suggest pricing power.",
+    "risks": "Skilled-labor shortage in HVAC trades; seasonality in installation revenue; key-person dependency on founder for client relationships.",
+    "sources": [
+      {"title": "Company website - About page (illustrative)", "url": "https://www.midwestmechanicalservices.example/about"},
+      {"title": "Company website - Services overview (illustrative)", "url": "https://www.midwestmechanicalservices.example/services"}
+    ],
+    "note": "DEMO DATA - this is a fictional illustrative company used to demonstrate the tool without requiring an API key."
+  },
+  "heartland industrial coatings": {
+    "company_name": "Heartland Industrial Coatings",
+    "website": "www.heartlandindustrialcoatings.example",
+    "industry": "Industrial Coatings & Surface Protection Services",
+    "headquarters": "Wichita, KS",
+    "founded_year": "1991",
+    "estimated_employees": "120-150 (estimated; unverified)",
+    "ownership_type": "Family-owned, privately held, second-generation leadership",
+    "business_summary": "Applies protective and specialty coatings to industrial equipment, pipelines, and infrastructure assets for energy, agriculture, and manufacturing clients. Long-standing customer relationships with multi-year MSAs.",
+    "products_services": "Protective coatings application, abrasive blasting, asset lifecycle coating programs, emergency field-service crews.",
+    "target_customers": "Regional utilities, grain processing facilities, oil & gas midstream operators.",
+    "recurring_revenue_evidence": {
+      "value": "Multi-year Master Service Agreements referenced in company case studies",
+      "confidence": "medium - based on public case studies, not audited financials"
+    },
+    "founder_led": {
+      "value": true,
+      "evidence": "Second-generation family leadership noted in company press releases; no outside institutional capital disclosed"
+    },
+    "market_fragmentation_notes": "Industrial coatings services is fragmented across regional players with high switching costs once an MSA is in place - attractive characteristics for a buy-and-build strategy.",
+    "geographic_footprint": "Kansas, Oklahoma, and parts of Nebraska",
+    "customer_concentration_risk": {
+      "value": "medium",
+      "evidence": "Public case studies reference a small number of large utility and midstream clients, suggesting possible concentration - flagged for manual diligence"
+    },
+    "growth_drivers": "Aging energy and agricultural infrastructure driving recurring re-coating demand; expansion into adjacent states; potential for tuck-in acquisitions of smaller crews.",
+    "risks": "Commodity/energy capex cycle exposure; environmental and safety regulatory burden; possible customer concentration (see above).",
+    "sources": [
+      {"title": "Company website - Case studies (illustrative)", "url": "https://www.heartlandindustrialcoatings.example/case-studies"},
+      {"title": "Company website - Leadership page (illustrative)", "url": "https://www.heartlandindustrialcoatings.example/leadership"}
+    ],
+    "note": "DEMO DATA - this is a fictional illustrative company used to demonstrate the tool without requiring an API key."
+  }
+}
